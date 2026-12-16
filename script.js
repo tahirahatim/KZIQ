@@ -88,3 +88,12 @@ if (reduceMotion) {
     image.src = image.dataset.staticSrc;
   });
 }
+
+const currentPage = window.location.pathname.split('/').filter(Boolean).pop() || 'index.html';
+document.querySelectorAll('.nav a, .mobile-menu a').forEach((link) => {
+  const page = new URL(link.href, window.location.href).pathname.split('/').filter(Boolean).pop() || 'index.html';
+  if (page === currentPage) {
+    link.classList.add('active');
+    link.setAttribute('aria-current', 'page');
+  }
+});
