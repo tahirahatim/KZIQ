@@ -1,0 +1,15 @@
+const toggle = document.querySelector('.menu-toggle');
+const menu = document.querySelector('#mobile-menu');
+
+toggle?.addEventListener('click', () => {
+  const open = toggle.getAttribute('aria-expanded') === 'true';
+  toggle.setAttribute('aria-expanded', String(!open));
+  menu.hidden = open;
+});
+
+menu?.querySelectorAll('a').forEach((link) => {
+  link.addEventListener('click', () => {
+    toggle.setAttribute('aria-expanded', 'false');
+    menu.hidden = true;
+  });
+});
