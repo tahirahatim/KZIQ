@@ -1,15 +1,15 @@
-# KZIQ website refresh
+# KZIQ website
 
-A framework-free, responsive static site built from the publicly visible KZIQ homepage content and the Awake reference direction.
+A responsive, framework-free agency website built as a static site. It uses the KZIQ logo supplied by the client and portfolio artwork from KZIQ's archived client portfolio.
 
 ## Run locally
 
-Open `index.html` in a browser, or use any static file server from this directory.
+Open `index.html` in a browser or serve this directory with any static file server.
 
-## Content follow-up
+## Deploy
 
-- Replace the founder placeholder with KZIQ's existing photo of M. Khizar Iqbal wearing sunglasses.
-- Add verified project URLs and their approved images to the portfolio section before describing or publishing case studies.
-- Confirm KZIQ's official logo asset and exact brand color before replacing the current typographic wordmark/accent.
+The site is configured for Render Static Sites with `render.yaml`. The published assets are stored in `assets/` and referenced locally by the page.
 
-All agency copy and contact information currently in the page reflect KZIQ's live homepage. The project area intentionally contains no invented work.
+## Portfolio image credits
+
+The selected work gallery uses KZIQ portfolio images for UAE Podiatry, Chicken Squared, GO Displays, Tomea, and Perfect Wedding Day. These are portfolio samples, not linked case studies.
