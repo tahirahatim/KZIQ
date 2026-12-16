@@ -21,6 +21,14 @@ document.addEventListener('keydown', (event) => {
 });
 
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.querySelectorAll('img[data-fallback]').forEach((image) => {
+  image.addEventListener('error', () => {
+    if (image.dataset.fallbackApplied) return;
+    image.dataset.fallbackApplied = 'true';
+    image.src = image.dataset.fallback;
+  });
+});
+
 const revealItems = document.querySelectorAll('[data-reveal]');
 if ('IntersectionObserver' in window && !reduceMotion) {
   const revealObserver = new IntersectionObserver((entries, observer) => {

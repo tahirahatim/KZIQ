@@ -1,6 +1,6 @@
 # KZIQ creative studio website
 
-A responsive, framework-free, multi-page creative agency site. It uses KZIQ's supplied logo files, original animated SVG artwork, and selected visual samples from the archived KZIQ portfolio.
+A responsive, framework-free, multi-page creative agency site. It uses KZIQ's supplied logo files, original animated SVG artwork, and visuals linked from client websites supplied by KZIQ.
 
 ## Pages
 
@@ -12,7 +12,7 @@ A responsive, framework-free, multi-page creative agency site. It uses KZIQ's su
 
 ## Run locally
 
-Open `index.html` in a browser or serve this directory with any static file server. All site artwork and portfolio images are local assets in `assets/`.
+Open `index.html` in a browser or serve this directory with any static file server. Original artwork and logos are in `assets/`; selected project photography is served by the linked client websites.
 
 ## Motion and accessibility
 
@@ -20,4 +20,4 @@ The site includes a custom desktop cursor, scroll reveals, scroll-linked paralla
 
 ## Portfolio notes
 
-The work page currently shows archived KZIQ portfolio artwork for UAE Podiatry, Chicken Squared, GO Displays, Tomea, and Perfect Wedding Day. Add live project URLs and approved case-study details before publishing those projects as linked client work.
+The work page links to current client websites supplied by KZIQ. Add corrected URLs for any client sites that are unavailable before publishing those projects.

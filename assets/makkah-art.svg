@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <defs><linearGradient id="bg" x1="111" y1="76" x2="1093" y2="753" gradientUnits="userSpaceOnUse"><stop stop-color="#102e3a"/><stop offset="1" stop-color="#123f4b"/></linearGradient><linearGradient id="glass" x1="364" y1="172" x2="821" y2="687" gradientUnits="userSpaceOnUse"><stop stop-color="#d4ffef" stop-opacity=".86"/><stop offset="1" stop-color="#78e2bd" stop-opacity=".3"/></linearGradient><filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="36"/></filter></defs>
+  <rect width="1200" height="800" fill="url(#bg)"/><circle cx="923" cy="152" r="226" fill="#34dca2" fill-opacity=".18" filter="url(#blur)"/><circle cx="196" cy="702" r="253" fill="#6046aa" fill-opacity=".24" filter="url(#blur)"/>
+  <g opacity=".2" stroke="#d7fff1"><path d="M0 145h1200M0 244h1200M0 343h1200M0 442h1200M0 541h1200M0 640h1200M0 739h1200"/><path d="M92 0v800M192 0v800M292 0v800M392 0v800M492 0v800M592 0v800M692 0v800M792 0v800M892 0v800M992 0v800M1092 0v800"/></g>
+  <rect x="370" y="176" width="460" height="448" rx="42" fill="url(#glass)" stroke="#e9fff8" stroke-opacity=".72" stroke-width="2"/>
+  <rect x="427" y="234" width="346" height="326" rx="28" fill="#143d46" fill-opacity=".82"/>
+  <path d="M570 292h60v82h82v60h-82v82h-60v-82h-82v-60h82v-82Z" fill="#34dca2"/>
+  <circle cx="600" cy="424" r="208" stroke="#34dca2" stroke-opacity=".4" stroke-width="2" stroke-dasharray="2 12"><animateTransform attributeName="transform" type="rotate" from="0 600 424" to="360 600 424" dur="70s" repeatCount="indefinite"/></circle>
+  <g transform="rotate(-24 285 307)"><rect x="160" y="269" width="250" height="76" rx="38" fill="#f2f0e9"/><path d="M285 269h87a38 38 0 0 1 38 38v0a38 38 0 0 1-38 38h-87v-76Z" fill="#34dca2"/><path d="M285 269v76" stroke="#153f47" stroke-opacity=".36"/></g>
+  <g transform="rotate(28 920 558)"><rect x="817" y="525" width="205" height="66" rx="33" fill="#a58be9"/><path d="M919.5 525h69.5a33 33 0 0 1 33 33v0a33 33 0 0 1-33 33h-69.5v-66Z" fill="#f2f0e9"/><path d="M920 525v66" stroke="#6046aa" stroke-opacity=".5"/></g>
+  <circle cx="245" cy="552" r="7" fill="#34dca2"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle><circle cx="980" cy="298" r="5" fill="#f2f0e9" opacity=".8"/>
+</svg>
