@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 760" fill="none">
+ <defs><linearGradient id="r" x1="70" x2="680" y1="650" y2="100" gradientUnits="userSpaceOnUse"><stop stop-color="#6046AA"/><stop offset=".48" stop-color="#A98CF4"/><stop offset="1" stop-color="#34DCA2"/></linearGradient><radialGradient id="h" cx="0" cy="0" r="1" gradientTransform="matrix(0 390 -390 0 380 380)" gradientUnits="userSpaceOnUse"><stop stop-color="#6046AA" stop-opacity=".34"/><stop offset="1" stop-color="#17151E" stop-opacity="0"/></radialGradient></defs>
+ <circle cx="380" cy="380" r="370" fill="url(#h)"/>
+ <g stroke="url(#r)" stroke-opacity=".78">
+  <path d="M60 510C178 330 256 219 372 252c133 38 146 233 289 244" stroke-width="2"></path>
+  <path d="M38 554C168 352 271 204 390 224c145 24 156 251 317 261" opacity=".75"/>
+  <path d="M20 594C160 368 284 183 408 202c154 23 165 269 325 274" opacity=".58"/>
+  <path d="M2 636C154 389 298 163 424 180c161 23 176 287 334 289" opacity=".42"/>
+  <path d="M-20 676C141 410 310 140 441 159c172 25 183 309 348 311" opacity=".28"/>
+ </g>
+ <g fill="#34DCA2"><circle cx="192" cy="348" r="4"></circle><circle cx="584" cy="434" r="3"/></g><g fill="#B9A7F2"><circle cx="400" cy="222" r="3"/><circle cx="326" cy="566" r="2"/></g>
+</svg>

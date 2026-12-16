@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" fill="none">
+  <defs>
+    <radialGradient id="core" cx="0" cy="0" r="1" gradientTransform="matrix(2 430 -430 2 433 434)" gradientUnits="userSpaceOnUse"><stop stop-color="#9A70F0"/><stop offset=".42" stop-color="#6046AA"/><stop offset="1" stop-color="#17151E" stop-opacity="0"/></radialGradient>
+    <linearGradient id="line" x1="112" x2="791" y1="145" y2="741" gradientUnits="userSpaceOnUse"><stop stop-color="#34DCA2"/><stop offset=".45" stop-color="#A88CF5"/><stop offset="1" stop-color="#6046AA"/></linearGradient>
+    <linearGradient id="ring" x1="146" x2="738" y1="166" y2="754" gradientUnits="userSpaceOnUse"><stop stop-color="#34DCA2"/><stop offset=".5" stop-color="#6046AA"/><stop offset="1" stop-color="#BCA9F8"/></linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="14" result="blur"/><feComposite in="SourceGraphic" in2="blur" operator="over"/></filter>
+  </defs>
+  <circle cx="450" cy="450" r="410" fill="url(#core)" opacity=".5"/>
+  <g class="orbital orbital-one"><ellipse cx="450" cy="450" rx="326" ry="144" stroke="url(#ring)" stroke-opacity=".8" stroke-width="2" transform="rotate(-37 450 450)"/><ellipse cx="450" cy="450" rx="337" ry="147" stroke="#fff" stroke-opacity=".14" transform="rotate(38 450 450)"/><circle cx="710" cy="252" r="9" fill="#34DCA2" filter="url(#glow)"/></g>
+  <g class="orbital orbital-two"><ellipse cx="450" cy="450" rx="252" ry="330" stroke="url(#ring)" stroke-opacity=".44" stroke-width="1.5" transform="rotate(53 450 450)"/><ellipse cx="450" cy="450" rx="180" ry="326" stroke="#fff" stroke-opacity=".17" transform="rotate(-24 450 450)"/><circle cx="259" cy="174" r="6" fill="#BCA9F8"/></g>
+  <g class="signal-rings"><circle cx="450" cy="450" r="103" stroke="url(#line)" stroke-width="1.5"/><circle cx="450" cy="450" r="145" stroke="#fff" stroke-opacity=".17"/><circle cx="450" cy="450" r="195" stroke="#fff" stroke-opacity=".1"/><circle cx="450" cy="450" r="250" stroke="#fff" stroke-opacity=".07"/></g>
+  <path class="signal-wave" d="M106 456h164l36-66 46 119 49-174 54 228 45-126 41 79 35-60h220" stroke="url(#line)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1100" stroke-dashoffset="0"></path>
+  <circle class="core-dot" cx="450" cy="450" r="26" fill="#34DCA2"></circle><circle cx="450" cy="450" r="9" fill="#17151E"/>
+  <g fill="#fff" opacity=".6"><circle cx="157" cy="312" r="2"/><circle cx="747" cy="601" r="2"/><circle cx="329" cy="732" r="1.5"/><circle cx="635" cy="160" r="1.5"/><circle cx="195" cy="600" r="1.5"/><circle cx="716" cy="366" r="2"/></g>
+</svg>
