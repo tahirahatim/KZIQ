@@ -29,6 +29,8 @@ document.querySelectorAll('img[data-fallback]').forEach((image) => {
   });
 });
 
+document.querySelectorAll('.service-detail, .blog-card, .team-card, .contact-detail-grid > div, .capability-columns > div').forEach((item) => item.setAttribute('data-reveal', ''));
+document.querySelectorAll('.archive-card figure img, .feature-image img').forEach((image) => image.setAttribute('data-parallax', '0.035'));
 const revealItems = document.querySelectorAll('[data-reveal]');
 if ('IntersectionObserver' in window && !reduceMotion) {
   const revealObserver = new IntersectionObserver((entries, observer) => {
